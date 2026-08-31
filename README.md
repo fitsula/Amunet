@@ -1,3 +1,5 @@
+
+
 ## Step 1: Clone
 
 Open folder with your website and clone repo
@@ -14,10 +16,9 @@ Open folder with your website and clone repo
 2. Import db dump
 
 ``` bash
-    mysql -uname -p pass amunet < mysql_database.sql
+    mysql -u username -p amunet < mysql_database.sql
 
 ```
-
 
 
 
@@ -29,7 +30,6 @@ Change next variables: dbServername, dbUsername, dbUserpass, dbName
 
 
 
-
 ## Step 4: Include
 
 Add next line into needed to monitoring pages
@@ -38,7 +38,6 @@ Add next line into needed to monitoring pages
     <?php include 'amunet.php'; ?>
 
 ```
-
 
 
 
